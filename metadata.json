@@ -1,0 +1,6 @@
+{
+  "name": "AgroBangla",
+  "description": "Bilingual (Bangla & English) Agro & Farming Android app with 18 categories, Bangladesh location filters, multi-farm management, analytics, admin panel, and Google Apps Script sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
